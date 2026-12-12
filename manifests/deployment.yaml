@@ -18,7 +18,7 @@ spec:
     spec:
       containers:
         - name: speedtest
-          image: ghcr.io/librespeed/speedtest:6.1.0
+          image: ghcr.io/librespeed/speedtest:6.3.1
           ports:
             - name: http
               containerPort: 8080
